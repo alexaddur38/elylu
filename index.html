@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>ElyLu · Beauty & Accessories Boutique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<div class="offer-banner">✦ ENVÍO GRATUITO EN COMPRAS MAYORES A <span style="font-size:1.1rem; font-weight:600; letter-spacing:2px;">$20.000</span> ✦</div>
+
+<header class="header">
+    <div class="brand-wrap">
+        <div class="brand-ornament">Bijouterie & Beauty Concept</div>
+        <h1 class="brand-title">ElyLu</h1>
+        <div class="brand-sub">Beauty, Accesorios & Tendencias · Tucumán</div>
+    </div>
+    <div class="header-actions">
+        <button class="header-icon-btn" id="wishlistToggleBtn" title="Favoritos">
+            <span style="font-size:1rem; line-height:1;">♡</span>
+            <span class="wishlist-count" id="wishlistCount">0</span>
+        </button>
+        <button class="menu-hamburger" id="menuToggle" aria-label="Menú">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+    </div>
+</header>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<nav class="dropdown-menu" id="dropdownMenu">
+    <button class="menu-close-btn">✕</button>
+    <div class="menu-header-logo">ElyLu</div>
+    <div id="menuContent"></div>
+</nav>
+
+<aside class="wishlist-panel" id="wishlistPanel">
+    <div class="wishlist-panel-header">
+        <span class="wishlist-panel-title">Favoritos</span>
+        <button class="menu-close-btn" style="position:static">✕</button>
+    </div>
+    <div class="wishlist-panel-body" id="wishlistPanelBody"></div>
+    <div class="wishlist-total-bar" id="wishlistTotalBar">
+        <div class="wishlist-total-inner">
+            <span class="wishlist-total-label">Total estimado</span>
+            <span class="wishlist-total-amount" id="wishlistTotalAmount"></span>
+            <span class="wishlist-total-count" id="wishlistTotalCount"></span>
+        </div>
+        <a id="btnEnviarPedido" class="btn-enviar-pedido" href="#" target="_blank">Enviar Pedido</a>
+    </div>
+</aside>
+
+<div class="main-categories">
+    <div class="cats-scroll" id="mainCatsContainer"></div>
+</div>
+<div class="subcategories-bar" id="subcategoriesBar" style="display:none;"></div>
+
+<div class="search-sort-bar">
+    <div class="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" class="search-input" id="searchInput" placeholder="Buscar pieza, código o material…">
+    </div>
+    <select class="sort-select" id="sortSelect">
+        <option value="default">Ordenar</option>
+        <option value="price-asc">Menor precio</option>
+        <option value="price-desc">Mayor precio</option>
+        <option value="name-asc">A → Z</option>
+        <option value="discount">Con descuento</option>
+    </select>
+</div>
+<div class="results-info" id="resultsInfo"></div>
+
+<section class="products-section">
+    <div class="products-grid" id="productsGrid"></div>
+    <div class="empty-state" id="emptyState">
+        <div class="empty-state-icon">◇</div>
+        <h3>Sin resultados</h3>
+        <p>Intenta con otro término o categoría</p>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-brand">ElyLu</div>
+        <div class="footer-ornament">· · ·</div>
+        <div class="footer-tagline">Accesorios, beauty & detalles que inspiran</div>
+        <div class="footer-divider"></div>
+        <div class="footer-links">
+            <a href="#">Inicio</a>
+            <a href="#">Colecciones</a>
+            <a href="#">Sobre nosotras</a>
+        </div>
+        <a href="https://wa.me/543815711756?text=Hola!%20Me%20interesa%20la%20colección%20ElyLu" class="btn-whatsapp" target="_blank">📲 Escribinos por WhatsApp</a>
+        <div class="footer-copy">© 2026 ElyLu · Todos los derechos reservados</div>
+    </div>
+</footer>
+
+<div class="modal-overlay" id="productModal">
+    <div class="modal" id="modalInner">
+        <div class="modal-img-wrap">
+            <img class="modal-img" id="modalImg" src="" alt="">
+            <button class="modal-close-btn">✕</button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+    </div>
+</div>
+
+<button class="scroll-top" id="scrollTop">↑</button>
+<div class="toast" id="toast"></div>
+
+<script src="/js/catalogo.js"></script>
+</body>
+</html>

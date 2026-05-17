@@ -1,0 +1,29 @@
+backend:
+  name: github
+  repo: TU-USUARIO/TU-REPOSITORIO
+  branch: main
+
+media_folder: "img"
+public_folder: "/img"
+
+collections:
+  - name: "productos"
+    label: "Productos"
+    folder: "data"
+    create: true
+    slug: "productos"
+    extension: "json"
+    format: "json"
+    fields:
+      - { label: "ID", name: "id", widget: "string", required: true }
+      - { label: "Nombre", name: "nombre", widget: "string", required: true }
+      - { label: "Precio", name: "precio", widget: "number", required: true, valueType: "int" }
+      - { label: "Precio Original (opcional)", name: "precioOriginal", widget: "number", required: false, valueType: "int" }
+      - { label: "Descuento (%)", name: "descuento", widget: "number", required: false, valueType: "int", default: 0 }
+      - { label: "Categoría", name: "categoria", widget: "select", options: ["joyeria", "belleza", "unas", "cabello", "sets_regalos"], required: true }
+      - { label: "Subcategoría", name: "subcategoria", widget: "select", options: ["anillos","collares","gargantillas","pulseras","tobilleras","aros","sets_joya","dijes","labiales","brillos","bases","mascaras","sombras","skincare","splash","esmaltes","semipermanentes","postizas","tips","nailart","pinceles","limas","coleros","scrunchies","hebillas","vinchas","broches","clips","monos","kits_cumple","combo_belleza","combo_unas","joya_set","box_regalo"], required: true }
+      - { label: "Material", name: "material", widget: "string", required: true }
+      - { label: "Descripción", name: "descripcion", widget: "text", required: true }
+      - { label: "Imagen", name: "imagen", widget: "image", required: true }
+      - { label: "¿Es Novedad?", name: "esNovedad", widget: "boolean", default: false, required: false }
+      - { label: "¿Es Oferta?", name: "esOferta", widget: "boolean", default: false, required: false }

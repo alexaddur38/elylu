@@ -1,0 +1,15 @@
+# Cache por 1 día para imágenes y JSON
+/img/*
+  Cache-Control: public, max-age=86400
+
+/data/*.json
+  Cache-Control: public, max-age=3600
+
+# Sin cache para el admin
+/admin/*
+  Cache-Control: no-cache
+
+# Default
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
